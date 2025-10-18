@@ -1,0 +1,1 @@
+export { occtimportjs } from "./occt/occt-import-js.js";
